@@ -1,0 +1,8 @@
+{
+  "name": "peekandsee",
+  "description": "build staging successfully",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
